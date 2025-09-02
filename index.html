@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>My Portfolio</title>
+  <meta name="description" content="A modern, responsive one‑page portfolio with Home, About, Education and Contact sections." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  
+</head>
+<body>
+  <!-- NAVBAR -->
+  <nav class="nav">
+    <div class="container nav-inner">
+      <div class="brand"><div class="logo" aria-hidden="true"></div> <span>My Portfolio</span></div>
+      <div class="hamburger" id="hamburger" aria-label="Toggle Menu" aria-expanded="false" aria-controls="menu">
+        <span></span><span></span><span></span>
+      </div>
+      <div class="menu" id="menu">
+        <a href="#home" class="navlink active">Home</a>
+        <a href="#about" class="navlink">About</a>
+        <a href="#education" class="navlink">Education</a>
+        <a href="#contact" class="navlink">Contact</a>
+      </div>
+      <div class="right">
+        <button class="btn outline" id="themeBtn" aria-label="Toggle Theme">Light/Dark</button>
+        <button class="btn" id="cvBtn">View CV</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero container" id="home">
+    <div class="grid">
+      <div class="intro card">
+        <span class="badge">Hello! I'm a <strong style="color:var(--primary)">Sumit Dutt :(MERN full stack Developer)</strong></span>
+        <h1 class="title">Welcome—this is my <span style="background:linear-gradient(90deg,var(--primary),var(--primary-2),var(--accent));-webkit-background-clip:text;background-clip:text;color:transparent">Portfolio</span></h1>
+        <p class="subtitle">I build fast, responsive and beautiful web experiences using HTML, advanced CSS and JavaScript. Explore my background, education and ways to contact me below.</p>
+        <div class="cta">
+          <a href="#contact" class="btn">Hire / Contact</a>
+          <a href="#about" class="btn outline">About</a>
+          <a href="#education" class="btn outline">Education</a>
+          <button class="btn" id="cvBtn2">View CV</button>
+        </div>
+        <div class="glow" aria-hidden="true"></div>
+      </div>
+      <div class="profile card">
+        <div class="pfp" aria-label="Profile Photo">
+          <!-- -----My-pick------- -->
+          <img alt="My profile photo" src="./p1.jpg"/>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ABOUT -->
+  <section class="section container" id="about">
+    <h2>About</h2>
+    <p class="lead">I focus on pixel‑perfect UI, clean code and performance. Here are my skills and favorite tools:</p>
+    <div class="about">
+      <div class="card">
+        <h3>Skills</h3>
+        <div class="kv">
+          <div class="item"><span>Markup</span><strong>HTML5</strong></div>
+          <div class="item"><span>Styling</span><strong>CSS3,Bootstrap, Grid, GSAP, Framer Motion</strong></div>
+          <div class="item"><span>JS</span><strong>ES6+, DOM, Fetch</strong></div>
+          <div class="item"><span>UI</span><strong>Responsive, A11y</strong></div>
+        </div>
+        <p class="hint">Advanced CSS: glassmorphism, gradients, sticky nav, transitions, etc.</p>
+      </div>
+      <div class="card">
+        <h3>Tools</h3>
+        <div class="kv">
+          <div class="item"><span>Design</span><strong>React.js</strong></div>
+          <div class="item"><span>VCS</span><strong>Git</strong></div>
+          <div class="item"><span>Build</span><strong>Vite / NPM</strong></div>
+          <div class="item"><span>Others</span><strong>Node.js, Express.js & MongoDB</strong></div>
+        </div>
+        <div style="margin-top:12px">
+          <button class="btn" id="cvBtn3">View CV</button>
+          <a class="btn outline" href="https://drive.google.com/file/d/1v_8U3o23mjJuCduiIsPKPWPeZF60SliF/view?usp=drive_link" target="_blank" rel="noopener">Download CV</a>
+          <p class="hint">The link above opens <code>cv.pdf</code>. Keep your file name the same or update the link.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section class="section container" id="education">
+    <h2>Education</h2>
+    <p class="lead">A quick look at my studies and certifications:</p>
+    <div class="timeline">
+      <div class="edu">
+        <div class="dot"></div>
+        <div>
+          <h3>M.C.A (Computer Application)</h3>
+          <div class="meta">2023–2025 • Dr. A.P.J. Abdul Kalam Technical University </div>
+          <p>Focus on Data Structures, Web Development, OS and Networking.</p>
+        </div>
+      </div>
+      <div class="edu">
+        <div class="dot" style="background:var(--accent)"></div>
+        <div>
+          <h3>B.C.A </h3>
+          <div class="meta">2020-2023. Chaudhary Charan Singh University</div>
+          <p>Foucus on Front-end, Back-end</p>
+        </div>
+      </div>
+      <div class="edu">
+        <div class="dot" style="background:var(--accent)"></div>
+        <div>
+          <h3>UP-Board(XII) - PCM (Physic, Chemistry, Math)</h3>
+          <div class="meta">2020. Baba Inter College Muradnagar, Ghaziabad</div>
+          <p>I completed my class 12 education from Baba Inter College Muradnagar Ghaziabad, under the UP board, where I studied Physics, Chemistry, and Mathematics (PCM) with Computer Science.</p>
+        </div>
+      </div>
+      <div class="edu">
+        <div class="dot" style="background:var(--accent)"></div>
+        <div>
+          <h3>UP-Board(X)</h3>
+          <div class="meta">2018. Baba Inter College Muradnagar, Ghaziabad</div>
+          <p>I completed my class 10 education from Baba Inter College Muradnagar, Ghaziabad, under the UP board.</p>
+        </div>
+      </div>
+      
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section container" id="contact">
+    <h2>Contact</h2>
+    <p class="lead">Send a message for projects, freelance or any info. Fields marked * are required.</p>
+    <form id="contactForm" novalidate>
+      <div class="row">
+        <div class="field" id="f-name">
+          <label for="name">Full Name *</label>
+          <input id="name" name="name" type="text" placeholder="Enter your name" required minlength="3" />
+          <div class="err">Please enter at least 3 characters.</div>
+        </div>
+        <div class="field" id="f-email">
+          <label for="email">Email *</label>
+          <input id="email" name="email" type="email" placeholder="you@example.com" required />
+          <div class="err">Please enter a valid email.</div>
+        </div>
+      </div>
+      <div class="row">
+        <div class="field" id="f-phone">
+          <label for="phone">Phone</label>
+          <input id="phone" name="phone" type="tel" placeholder="+91----------" pattern="^[0-9\s+-]{7,15}$" />
+          <div class="err">Only digits, space, + or - are allowed.</div>
+        </div>
+        <div class="field" id="f-subject">
+          <label for="subject">Subject *</label>
+          <input id="subject" name="subject" type="text" placeholder="Subject of your message" required minlength="3" />
+          <div class="err">Subject must be at least 3 characters.</div>
+        </div>
+      </div>
+      <div class="field" id="f-message">
+        <label for="message">Message *</label>
+        <textarea id="message" name="message" rows="5" placeholder="Write your message" required minlength="10"></textarea>
+        <div class="err">Message must be at least 10 characters.</div>
+      </div>
+      <div style="display:flex;gap:10px;align-items:center">
+        <button class="btn" type="submit">Send</button>
+        <span class="ok" id="formOk">Thanks! Your message is ready.</span>
+      </div>
+      <p class="hint">Demo mode: This form will not submit to a server yet.</p>
+    </form>
+  </section>
+
+  <footer>
+    © <span id="year"></span> Sumit Dutt • All rights reserved
+  </footer>
+
+  <!-- CV MODAL -->
+  <div class="modal" id="cvModal" aria-hidden="true" role="dialog" aria-labelledby="cvTitle">
+    <div class="sheet">
+      <header>
+        <h3 id="cvTitle">My CV</h3>
+        <div style="display:flex;gap:8px">
+          <a class="btn outline" href="cv.pdf" target="_blank" rel="noopener">Open in new tab</a>
+          <button class="btn" id="cvClose">Close</button>
+        </div>
+      </header>
+      <div class="body">
+        <!-- Update src with your file path if needed -->
+        <iframe src="cv.pdf" title="CV Viewer"></iframe>
+      </div>
+    </div>
+  </div>
+
+ <script src="./script.js"></script>
+</body>
+</html>
